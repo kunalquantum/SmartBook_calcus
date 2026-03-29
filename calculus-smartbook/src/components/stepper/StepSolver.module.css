@@ -1,0 +1,46 @@
+.solver {
+  display: flex; flex-direction: column; gap: 16px;
+}
+
+.header {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px 24px;
+}
+.problemLabel {
+  font-family: var(--font-mono); font-size: 0.7rem;
+  color: var(--text3); letter-spacing: 0.08em;
+  text-transform: uppercase; margin-bottom: 10px;
+}
+.problem {
+  font-size: 1.05rem;
+  overflow-x: auto;
+  text-align: center;
+}
+
+.steps {
+  display: flex; flex-direction: column; gap: 10px;
+}
+
+.controls {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px 20px;
+  display: flex; flex-direction: column; gap: 14px;
+}
+
+.dotsRow {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px;
+}
+
+.counter {
+  font-family: var(--font-mono); font-size: 0.78rem;
+  color: var(--text3); white-space: nowrap;
+}
+
+.buttons {
+  display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end;
+}

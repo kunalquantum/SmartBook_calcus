@@ -1,0 +1,73 @@
+.card {
+  display: flex;
+  gap: 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  animation: stepIn 0.35s ease both;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+.card::after {
+  content: '';
+  position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
+  background: var(--border);
+  transition: background 0.2s;
+}
+.card.active::after  { background: var(--violet); }
+.card.highlight::after { background: var(--teal); }
+
+.card.active {
+  border-color: rgba(124,111,255,0.25);
+  box-shadow: 0 0 0 1px rgba(124,111,255,0.1) inset, var(--shadow-sm);
+}
+.card.highlight {
+  border-color: rgba(38,198,162,0.2);
+  background: rgba(38,198,162,0.04);
+}
+
+.indexBadge {
+  flex-shrink: 0;
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  background: var(--bg3);
+  border: 1px solid var(--border2);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-mono); font-size: 0.75rem;
+  color: var(--text2); font-weight: 500;
+  margin-top: 2px;
+}
+.card.active .indexBadge {
+  background: rgba(124,111,255,0.2);
+  border-color: var(--violet);
+  color: var(--violet2);
+}
+
+.body { flex: 1; min-width: 0; }
+
+.title {
+  font-size: 0.8rem; font-weight: 600;
+  color: var(--text2);
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.card.active .title { color: var(--violet2); }
+
+.latexBox {
+  background: var(--bg3);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  overflow-x: auto;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.explanation {
+  font-size: 0.85rem;
+  color: var(--text2);
+  line-height: 1.65;
+}

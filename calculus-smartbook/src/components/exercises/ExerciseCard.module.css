@@ -1,0 +1,45 @@
+.card {
+  background: var(--card);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+.card.correct { border-color: rgba(38,198,162,0.3); box-shadow: 0 0 0 1px rgba(38,198,162,0.08) inset; }
+.card.wrong   { border-color: rgba(255,83,112,0.25); }
+
+.header {
+  display: flex; align-items: center; gap: 10px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg2);
+  flex-wrap: wrap;
+}
+.num {
+  font-family: var(--font-mono); font-size: 0.8rem;
+  color: var(--text3); font-weight: 500;
+  min-width: 28px;
+}
+.diffBadge {
+  font-size: 0.72rem; font-weight: 600;
+  padding: 3px 10px; border-radius: 20px;
+  letter-spacing: 0.03em;
+}
+.type {
+  font-size: 0.78rem; color: var(--text3);
+  font-family: var(--font-mono);
+}
+.verdict {
+  margin-left: auto;
+  font-size: 0.82rem; font-weight: 600;
+  animation: scaleIn 0.2s ease both;
+}
+.verdOk  { color: var(--teal2); }
+.verdErr { color: var(--red); }
+
+.body   { padding: 22px 20px; }
+.footer {
+  padding: 14px 20px;
+  border-top: 1px solid var(--border);
+  background: var(--bg2);
+}

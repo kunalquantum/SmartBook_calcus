@@ -1,0 +1,133 @@
+.page {
+  max-width: 1100px; margin: 0 auto;
+  padding: 48px 24px 80px;
+  display: flex; flex-direction: column; gap: 56px;
+}
+
+/* ── Hero ────────────────────────────────────── */
+.hero {
+  text-align: center;
+  position: relative;
+  padding: 20px 0 10px;
+}
+.heroGlow {
+  position: absolute; top: -60px; left: 50%; transform: translateX(-50%);
+  width: 600px; height: 300px;
+  background: radial-gradient(ellipse, rgba(124,111,255,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+.heroTag {
+  display: inline-block;
+  font-family: var(--font-mono); font-size: 0.72rem;
+  color: var(--teal2); border: 1px solid rgba(38,198,162,0.3);
+  padding: 5px 14px; border-radius: 20px; margin-bottom: 22px;
+  letter-spacing: 0.08em; text-transform: uppercase;
+}
+.heroTitle {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 900; letter-spacing: -1.5px;
+  margin-bottom: 18px; line-height: 1.1;
+  color: var(--text);
+}
+.heroTitle em {
+  font-style: italic;
+  background: linear-gradient(135deg, var(--violet2), var(--pink2));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.heroSub {
+  color: var(--text2); font-size: 1rem;
+  max-width: 560px; margin: 0 auto 32px; line-height: 1.75;
+}
+.heroActions {
+  display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+
+.stats {
+  display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+}
+.statPill {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 12px 24px;
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+}
+.statNum   { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; color: var(--text); }
+.statLabel { font-size: 0.75rem; color: var(--text3); font-family: var(--font-mono); }
+
+/* ── Progress ────────────────────────────────── */
+.progressSection {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 20px 24px;
+}
+
+/* ── Topics ──────────────────────────────────── */
+.topics {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 20px;
+}
+.topicCard {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius-xl); padding: 28px;
+  position: relative; overflow: hidden;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+  display: flex; flex-direction: column; gap: 20px;
+}
+.topicCard:hover {
+  border-color: var(--tc);
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.4);
+}
+.tcGlow {
+  position: absolute; top: -40px; right: -40px;
+  width: 200px; height: 200px;
+  background: radial-gradient(circle, var(--tcs) 0%, transparent 70%);
+  pointer-events: none;
+}
+.tcHead { display: flex; gap: 16px; align-items: flex-start; }
+.tcIcon {
+  font-family: var(--font-mono); font-size: 1.4rem; font-weight: 600;
+  color: var(--tc); flex-shrink: 0; margin-top: 2px;
+}
+.tcTitle { font-size: 1.25rem; font-weight: 700; margin-bottom: 5px; }
+.tcDesc  { font-size: 0.84rem; color: var(--text2); line-height: 1.6; }
+
+.tcChapters {
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.chChip {
+  display: flex; align-items: center; gap: 6px;
+  background: var(--bg3); border: 1px solid var(--border2);
+  border-radius: var(--radius-md); padding: 5px 12px;
+  font-size: 0.78rem; color: var(--text2); text-decoration: none;
+  transition: all 0.18s;
+}
+.chChip:hover {
+  border-color: var(--tc); color: var(--text); text-decoration: none;
+  background: var(--card2);
+}
+.chChipIcon { font-family: var(--font-mono); font-size: 0.75rem; color: var(--text3); }
+
+.tcBtn { align-self: flex-start; }
+
+/* ── Quick links ─────────────────────────────── */
+.sectionHead {
+  font-size: 1.2rem; font-weight: 700; margin-bottom: 16px;
+}
+.qlGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;
+}
+.qlCard {
+  display: flex; align-items: center; gap: 14px;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 18px 20px;
+  text-decoration: none; color: var(--text);
+  transition: all 0.2s;
+}
+.qlCard:hover {
+  border-color: var(--border2); transform: translateY(-2px);
+  box-shadow: var(--shadow-sm); text-decoration: none; color: var(--text);
+}
+.qlIcon  { font-size: 1.4rem; flex-shrink: 0; }
+.qlTitle { font-size: 0.9rem; font-weight: 600; }
+.qlDesc  { font-size: 0.78rem; color: var(--text2); margin-top: 2px; }
+.qlArrow { margin-left: auto; color: var(--text3); font-size: 1rem; }

@@ -1,0 +1,47 @@
+.sidebar {
+  width: 220px; flex-shrink: 0;
+  display: flex; flex-direction: column; gap: 6px;
+}
+
+.topicLabel {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px 14px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 4px;
+}
+.topicIcon {
+  font-family: var(--font-mono); font-size: 1.1rem; font-weight: 600;
+}
+.topicName {
+  font-family: var(--font-display); font-size: 0.95rem; font-weight: 700;
+  color: var(--text);
+}
+
+.chapters { display: flex; flex-direction: column; gap: 2px; }
+
+.chLink {
+  display: flex; align-items: center; gap: 10px;
+  padding: 9px 14px; border-radius: var(--radius-md);
+  text-decoration: none; color: var(--text2);
+  font-size: 0.84rem; transition: all 0.18s;
+  position: relative;
+}
+.chLink:hover { background: var(--bg3); color: var(--text); text-decoration: none; }
+.chLink.active {
+  background: rgba(124,111,255,0.1);
+  color: var(--violet2);
+}
+.chLink.done { color: var(--text2); }
+
+.chIcon {
+  font-family: var(--font-mono); font-size: 0.8rem;
+  color: var(--text3); width: 18px; text-align: center; flex-shrink: 0;
+}
+.chLink.active .chIcon { color: var(--violet); }
+
+.chLabel { flex: 1; }
+
+.check {
+  font-size: 0.72rem; color: var(--teal2);
+  font-family: var(--font-mono);
+}

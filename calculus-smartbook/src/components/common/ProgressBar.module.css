@@ -1,0 +1,9 @@
+.wrap { display: flex; flex-direction: column; gap: 6px; }
+.top  { display: flex; justify-content: space-between; align-items: center; }
+.label { font-size: 0.8rem; color: var(--text2); }
+.pct   { font-family: var(--font-mono); font-size: 0.75rem; color: var(--text3); }
+.track {
+  height: 6px; background: var(--bg3);
+  border-radius: 3px; overflow: hidden;
+}
+.fill  { height: 100%; border-radius: 3px; }

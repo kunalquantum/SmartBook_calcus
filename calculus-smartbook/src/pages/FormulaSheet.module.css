@@ -1,0 +1,48 @@
+.page {
+  max-width: 1100px; margin: 0 auto;
+  padding: 40px 24px 80px;
+  display: flex; flex-direction: column; gap: 32px;
+}
+.header { display: flex; justify-content: space-between; align-items: flex-start; }
+.title { font-size: clamp(1.6rem,4vw,2.2rem); font-weight: 900; letter-spacing: -0.5px; }
+.sub   { color: var(--text2); font-size: 0.9rem; margin-top: 4px; }
+
+.filters {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 18px 20px;
+  display: flex; flex-direction: column; gap: 12px;
+}
+.search {
+  background: var(--bg3); border: 1.5px solid var(--border2);
+  border-radius: var(--radius-md); padding: 10px 16px;
+  color: var(--text); font-size: 0.9rem; font-family: var(--font-body);
+  outline: none; width: 100%; max-width: 360px;
+  transition: border-color 0.18s;
+}
+.search:focus { border-color: var(--violet); }
+.search::placeholder { color: var(--text3); }
+
+.pillRow { display: flex; gap: 6px; flex-wrap: wrap; }
+.pill {
+  background: var(--bg3); border: 1px solid var(--border2);
+  border-radius: 20px; padding: 5px 14px;
+  font-size: 0.78rem; color: var(--text2); cursor: pointer;
+  transition: all 0.18s;
+}
+.pill:hover { border-color: var(--violet); color: var(--text); }
+.pillActive {
+  background: rgba(124,111,255,0.15);
+  border-color: var(--violet); color: var(--violet2);
+}
+
+.group { display: flex; flex-direction: column; gap: 14px; }
+.groupHead { display: flex; align-items: center; gap: 10px; }
+.groupTitle { font-size: 1.05rem; font-weight: 700; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 12px;
+}
+
+.empty { color: var(--text2); text-align: center; padding: 60px 0; }

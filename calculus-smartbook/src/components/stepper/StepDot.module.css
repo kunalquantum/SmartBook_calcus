@@ -1,0 +1,25 @@
+.dots {
+  display: flex; align-items: center; gap: 8px;
+  flex-wrap: wrap;
+}
+.dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  border: none;
+  background: var(--bg3);
+  border: 1.5px solid var(--border2);
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+.dot:hover { background: var(--card2); border-color: var(--violet); }
+.dot.done {
+  background: rgba(124,111,255,0.3);
+  border-color: var(--violet);
+}
+.dot.active {
+  background: var(--violet);
+  border-color: var(--violet);
+  transform: scale(1.3);
+}

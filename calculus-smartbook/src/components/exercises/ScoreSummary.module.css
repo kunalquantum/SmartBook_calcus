@@ -1,0 +1,51 @@
+.wrap {
+  display: flex; flex-direction: column;
+  align-items: center; gap: 20px;
+  padding: 32px 24px;
+  animation: bounceIn 0.4s ease both;
+}
+
+.ring {
+  position: relative; width: 130px; height: 130px;
+}
+.svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+
+.track {
+  fill: none; stroke: var(--bg3); stroke-width: 8;
+}
+.fill {
+  fill: none; stroke-width: 8;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s cubic-bezier(0.4,0,0.2,1);
+}
+
+.center {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+}
+.pct {
+  font-family: var(--font-display); font-size: 1.8rem; font-weight: 700;
+  color: var(--text); line-height: 1;
+}
+.frac {
+  font-family: var(--font-mono); font-size: 0.75rem; color: var(--text2);
+  margin-top: 3px;
+}
+
+.grade {
+  font-family: var(--font-display); font-size: 1.4rem; font-weight: 700;
+}
+
+.breakdown {
+  display: flex; align-items: center; gap: 0;
+  background: var(--bg2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); overflow: hidden;
+}
+.stat {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 14px 24px; gap: 4px;
+}
+.statVal   { font-family: var(--font-mono); font-size: 1.3rem; font-weight: 600; color: var(--text); }
+.statLabel { font-size: 0.75rem; color: var(--text3); }
+.divider   { width: 1px; height: 40px; background: var(--border); }
